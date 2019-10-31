@@ -6,7 +6,7 @@
 
 ### [**Digital Procurement Concept**](https://github.com/MTendereProcurementSystem/MTender/wiki/Digital-Procurement-Concept)
  
-### [**Project stakeholders**]() 
+### [**Project stakeholders**](https://github.com/MTendereProcurementSystem/MTender/wiki/Project-stakeholders) 
 
 ### [**Additonal Information**]() 
 
