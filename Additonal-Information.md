@@ -1,0 +1,1 @@
+This wiki page is aimed at providing additional information related to MTender. More detailed documentation on the project will be progressively upgraded and linked through this section. 
