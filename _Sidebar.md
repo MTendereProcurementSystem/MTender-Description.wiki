@@ -12,5 +12,5 @@
 
 ###  [**MTender system**]() 
 * [**MTender disruptive technologies**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-disruptive-technologies) 
-* [**MTender features**]() 
+* [**MTender features**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-features) 
 * [**MTender architecture**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-system-architecture) 
