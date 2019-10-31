@@ -9,5 +9,4 @@ The MTender networking electronic procurement platform is a commercial electroni
 <p align="center">
   <img width="460" height="300" src="https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/MTender%20web.png">
 </p>
-
 Check all this out by yourself online: [www.mtender.gov.md](www.mtender.gov.md)
