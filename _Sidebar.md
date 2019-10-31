@@ -3,5 +3,6 @@
 * [**The Moldovan eProcurement Scheme**](https://github.com/MTendereProcurementSystem/MTender/wiki/The-Moldovan-eProcurement-Scheme) 
 * [**Digital Procurement Concept**](https://github.com/MTendereProcurementSystem/MTender/wiki/Digital-Procurement-Concept) 
 * [**MTender system features**]() 
+* [**MTender disruptive technology**]() 
 * [**Project stakeholders**]() 
 * [**Additonal Information**]() 
