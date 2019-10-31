@@ -3,7 +3,7 @@
 The result of this design choice is a self-executable BPMN engine that has the additional feature of ensuring a much higher level of accuracy in reflecting the regulation of the procurement process than non-electronic procurement management approaches. 
 
 <p align="center">
-  <img  height="300" src="https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/End-to-end_digital_process.png">
+  <img  src="https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/End-to-end_digital_process.png">
 </p>
 
 In some more detail:
