@@ -10,6 +10,8 @@
 
 ### [**Key Innovation Aspects**](https://github.com/MTendereProcurementSystem/MTender/wiki/Key-Innovation-Aspects)
 
+### [**Legal Dimension to the Social and Economic Benefits**](https://github.com/MTendereProcurementSystem/MTender/wiki/Legal-Dimension-to-the-Social-and-Economic-Benefits)
+
 ###  **MTender system** 
 * [**MTender disruptive technologies**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-disruptive-technologies) 
 * [**MTender features**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-features) 
