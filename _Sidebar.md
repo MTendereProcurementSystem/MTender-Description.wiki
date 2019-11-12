@@ -8,6 +8,8 @@
  
 ### [**Project stakeholders**](https://github.com/MTendereProcurementSystem/MTender/wiki/Project-stakeholders) 
 
+### [**Key Innovation Aspects**](https://github.com/MTendereProcurementSystem/MTender/wiki/Key-Innovation-Aspects)
+
 ###  **MTender system** 
 * [**MTender disruptive technologies**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-disruptive-technologies) 
 * [**MTender features**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-features) 
