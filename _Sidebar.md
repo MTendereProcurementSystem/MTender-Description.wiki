@@ -8,6 +8,8 @@
 
 ### [**Digital Procurement Concept**](https://github.com/MTendereProcurementSystem/MTender/wiki/Digital-Procurement-Concept)
 
+### [**Advantages of the Networking Multi Platform Model**](https://github.com/MTendereProcurementSystem/MTender/wiki/Advantages-of-the-Networking-Multi-Platform-Digital-Procurement)
+
 ### [**Key Innovation Aspects**](https://github.com/MTendereProcurementSystem/MTender/wiki/Key-Innovation-Aspects)
 
 ### [**Legal Dimension to the Social and Economic Benefits**](https://github.com/MTendereProcurementSystem/MTender/wiki/Legal-Dimension-to-the-Social-and-Economic-Benefits)
