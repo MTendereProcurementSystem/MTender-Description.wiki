@@ -13,6 +13,7 @@
 ### [**Legal Dimension to the Social and Economic Benefits**](https://github.com/MTendereProcurementSystem/MTender/wiki/Legal-Dimension-to-the-Social-and-Economic-Benefits)
 
 ###  **MTender system** 
+* [**MTender and Open Government Principles**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-and-Open-Government-Principles) 
 * [**MTender disruptive technologies**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-disruptive-technologies) 
 * [**MTender features**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-features) 
 * [**MTender architecture**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-system-architecture) 
