@@ -1,4 +1,6 @@
-![MTender](https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/MTender_logo.png)
+<p align="center">
+  <img width="460" src="https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/MTender_logo.png">
+</p>
 
 # Welcome to the MTender wiki!
 
