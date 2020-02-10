@@ -27,13 +27,13 @@ Component responsible for registering, uploading, archiving, organising and cont
 * Document Repository Management System - server managing the access to the file repository. It controls the access to the files and reads the files from the repository. Requires Internet Connection.
 * Document Repository - storage of the files attached to the tender notices, offers, and complaints. Does not require Internet Connection.
 Master Data Service 
-Component is responsible for providing a Data Management, both master and meta. Therefore consumers (such as NEPPs) are able to use centralized dictionary, identification, classification and other kinds of data needed to fulfill data-layer of procurement process according to the data models used (see bellow). 
+Component is responsible for providing a Data Management, both master and meta. Therefore consumers (such as NEPPs) are able to use centralized dictionary, identification, classification and other kinds of data needed to fulfil data-layer of procurement process according to the data models used (see below). 
 eAuction environment
-* Front-end Auction Servers - cluster of the front-end servers for the eAuction module, which serves eAuction users: displaying individual user’s page; retrieving the current status of the auction from the CDB server, etc.Requires Internet Connection.
+* Front-end Auction Servers - cluster of the front-end servers for the eAuction module, which serves eAuction users: displaying individual user’s page; retrieving the current status of the auction from the CDB server, etc. Requires Internet Connection.
 * Auction Public Server - front-end eAuction server, installed for the observers. It displays the web page for read-only users, so that everybody can watch how an eAuction is running. Current status of the auction is received from the DB auction server. It does not allow making bids. It requires Internet Connection.
 * Back-end Auction Server - back-end eAuction server. It receives bids uploaded through the front-end auction servers, saves them in the auction DB, and executes the logic of the eAuction module. During the auction, it keeps track of the time allocated to each bidder and it determines the sorting order of the bidders at the end of each round according to the award criteria. It does not require Internet Connection.
 * Auction DB Management Server - back-end server, which provides correlation between the back-end auction server and the auction DB. It does not require an Internet Connection.
-* Auction DB - auction database, which contains information about the auctions in progress and bids provided by every participant.It does not require an Internet Connection.
+* Auction DB - auction database, which contains information about the auctions in progress and bids provided by every participant. It does not require an Internet Connection.
 
 **Web portal**
 
