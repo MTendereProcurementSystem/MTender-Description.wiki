@@ -12,5 +12,5 @@
 * [**MTender architecture**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-system-architecture) 
 * [**MTender implementation**](https://github.com/MTendereProcurementSystem/MTender/wiki/MTender-implementation-plan)
 
-### [**Partners and stakeholders**](https://github.com/MTendereProcurementSystem/MTender/wiki/Project-stakeholders) 
+### [**Partners and stakeholders**](https://github.com/MTendereProcurementSystem/MTender-Description/wiki/Partners-and-stakeholders) 
 
