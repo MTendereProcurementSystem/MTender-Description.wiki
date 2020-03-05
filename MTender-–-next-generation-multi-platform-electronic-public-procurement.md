@@ -1,17 +1,20 @@
-The main key aspects of **MTender** as an innovative solution are depicted as follows:
+**MTender** offers several improvements to the multi-platform ‘software as a service’ model, first implemented in Portugal in 2008:
+* A single web portal encourages participation in public tenders by providing a ‘single point of access’ to literally all information on public procurement, online and in real time.
 
-* The **Web Portal encourages the participation** in public tenders by providing a single point of access to literally all information on public procurement, online and in real time.
+* **MTender** creates a transparent and trusted relationship between the government, the business community, and civil society by publishing all public procurement information in open data, captured at the source and in real time, ensuring it is accurate, unaltered and ready for re-use by all stakeholders.
 
-* MTender creates a **transparent relationship between the Government and the local business community** by providing mechanisms such as the submission and publication of clarifications, the publication of tender results once the bidding is finished, etc.
+* **MTender** reduces the time of the public procurement cycle by making the tendering process more agile, through actions such as integration with state digital registers, where available and including all online procurement processes. It also establishes automated qualification and evaluation methodologies that reduce the time required to complete the selection process, consequently improving compliance by reducing the risk of administrative mistakes.
 
-* MTender **decreases the time of the procurement cycle** by providing means to make the tendering process more agile, such as online submission of bidding documents or integration with state registers. It also establishes an **automated qualification process** that reduces the time required to evaluate and manage Economic Operators’ submitted data, consequently reducing the risk of administrative mistakes.
+* **MTender** integrates with the State Treasury to facilitate online invoicing, contracting and payment. 
 
-* MTender currently **integrates with the State Treasury**, and in the **future with other eGovernment services**, with the objective of decreasing the processing time of tendering processes, removing conventional means of communication and providing quality data coming from the eGovernment services.
+* **MTender** implements a standardised procurement process with automated sub-processes to facilitate the use of different procurement methods to fit the business needs of contracting authorities.
 
-* MTender implements a **standardized procurement process** with automated sub-processes to facilitate the management of different tending aspects (i.e. auction process).
+* The **MTender** central unit (CU) is highly maintainable, as it is decoupled from the NEPPs and e-government services, and because the process engine operates as a process manager. Furthermore, due to its decoupled nature, the CU is also scalable and can be easily implemented to interact with new network members.
 
-* The **Central Database Unit is highly maintainable** as it is **decoupled from the Network Electronic Procurement Platforms and eGovernment services** and operates as a centralized process manager.  Furthermore, due to its decoupled nature, the CDU is also scalable and can be easily implanted to interact with new NEPPs.
+* The connection between the **MTender** CU and the NEPPs is made through an API created using Kafka, which is an asynchronous and bidirectional platform. This provides the advantage of a sender not having to wait for a receiver’s answer, thereby improving the user experience by preventing blocked processes.
 
-* The connection between the **CDU** and NEPPs is through an API created using Kafka, which is an **asynchronous and bidirectional platform**. This provides the initial advantage of a sender not having to wait for a receiver’s answer, therefore, improving the **user experience** by avoiding the negative impact of blocked processes.
+* **MTender** processes are aligned with the most recent EU legislation:
+![EU Alignment](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/Pictures%20and%20logos/MTender-eu-practice.png)
 
-
+* **MTender** electronic procurement networking model is depicted below:
+![MTender Networking Model](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/Pictures%20and%20logos/MTender-high-level-architecture.png)
