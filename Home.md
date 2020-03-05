@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="300" src="https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/MTender_logo.png">
+  <img width="500" src="https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/MTender_logo.png">
 </p>
 
 # Welcome to the MTender wiki!
