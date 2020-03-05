@@ -15,4 +15,4 @@ MTender provides digital procurement services to end users – contracting autho
   <img width="460" height="300" src="https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/MTender%20web.png">
 </p>
 
-Check all this out by yourself online: [www.mtender.gov.md](www.mtender.gov.md)
+Read more about MTender on the website: [www.mtender.gov.md](www.mtender.gov.md)
