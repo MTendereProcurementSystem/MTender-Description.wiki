@@ -14,8 +14,8 @@
 
 * The connection between the **MTender** CU and the NEPPs is made through an **API** created using Kafka, which is an **asynchronous and bidirectional platform**. This provides the advantage of a sender not having to wait for a receiver’s answer, thereby improving the user experience by preventing blocked processes.
 
-* **MTender** processes are aligned with the most recent EU legislation:
+* **MTender** processes are **aligned with the most recent EU legislation**:
 ![EU Alignment](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/Pictures%20and%20logos/MTender-eu-practice.png)
 
-* **MTender** electronic procurement networking model is depicted below:
+* **MTender** **electronic procurement networking model** is depicted below:
 ![MTender Networking Model](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/Pictures%20and%20logos/MTender-high-level-architecture.png)
