@@ -7,7 +7,9 @@
 **NEPPs**
 
 The front-end platforms are web platforms that implement the electronic procurement system features and provide access for contracting authorities (CAs) and economic operators (EOs). The NEPPs interact with the central unit via the API and provide economic operators with temporary credentials to access the eAuction module hosted on the central unit. The NEPPs serve as a user interface – from the registration of a user account, through a User Interface (UI) for all transaction processes and functionalities, up to the ability of end users to access required e-government services.
+ 
 
+***
 
 **Central Unit**
 
@@ -21,19 +23,22 @@ The central unit (CU) communicates in real time with several NEPPs and external 
 * Operation service: Self-contained service responsible for identification of the commands between the CU, BPE, and the NEPPs.
 * Feed point: Platform to organise real-time communication between parties (including NEPPs) for transferring personalised data as a closed feed.
 * Public point: Component that displays CDB records in read-only mode. Only information allowed for publication by the current legislation is displayed.
-
-
+ 
+***
+ 
 **Document Service**
 
 This component is responsible for registering, uploading, archiving, organising and controlling access to all documents (files), enabling their long-term preservation in digital format, and ensuring that they can be easily retrieved without conversions. Its service also provides a basic document management functionality for the receipt, dispatch, storage and retrieval of documents. The component consists of the following:
 * Document repository management system: Server managing the access to the file repository. It controls the access to the files and reads the files from the repository. 
 * Document repository: Storage of the files attached to the tender notices, offers, and complaints. 
 
-
+*** 
+ 
 **Master Data Service**
 
 The master data service component is responsible for providing data management, both master and meta. Therefore consumers (such as NEPPs) are able to use the centralised dictionary, identification, classification and other kinds of data needed to fulfil the data-layer of the procurement process, according to the data models used.  
 
+***
 
 **eAuction environment**
 
@@ -43,7 +48,8 @@ The eAuction module is depicted on the following components:
 * Back-end eAuction server: Receives bids uploaded through the front-end auction servers, saves them in the auction database, and executes the logic of the eAuction module. During the auction, it keeps track of the time allocated to each bidder and determines the sorting order of the bidders at the end of each round according to the award criteria. 
 * Auction database management server: Back-end server, which provides correlation between the back-end auction server and the auction database. 
 * Auction database: Contains information about the auctions in progress and the bids provided by every participant. 
-
+ 
+***
 
 **Web portal**
 
