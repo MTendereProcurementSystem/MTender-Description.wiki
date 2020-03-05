@@ -11,7 +11,7 @@ The following table provides a high-level description of the MTender modules:
 |**eBudget**|eBudget allows the online definition and preparation of expenditure items, funding sources, periods of budgeting and budgets in structured form.|
 |**ePlanning**|ePlanning allows the scheduling of public procurement procedures from yearly and individual perspectives. Procurement planning involves adopting a coherent approach to the acquisition of work, goods, or services, the definition of the procurement process, the engagement of stakeholders, and the governance of the project.|
 |**eAccess**|eAccess allows user administrations on the CDU side to set the workflow, validation rules, data structure and other features of the tender information to be published by the NEPPs.|
-|**eNotices**|On the central database unit, the eNotices module will support the dispatch of procurement notices for online publication.|
+|**eNotices**|The eNotices module supports the dispatch of procurement notices for online publication.|
 |**eClarification**|The eClarification module allows economic operators to communicate with the contracting authority and request clarifications, both during the tendering process and at the end of the tendering period.|
 |**eSubmission**|This module must allow economic operators to prepare their bids in a structured and secure way in response to a contract notice and to submit their bids electronically, using the interactive submission workflows of the electronic procurement system.|
 |**eQualification**|This module handles the legal, economic and financial qualification of the tenderer selected for the award of a public contract through European Single Procurement Document (ESPD).|
