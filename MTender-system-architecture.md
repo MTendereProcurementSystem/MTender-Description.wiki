@@ -54,3 +54,7 @@ The eAuction module is depicted on the following components:
 **Web portal**
 
 The web portal presents procurement information in compliance with legislation regarding the public procurement framework. Additionally, it displays data on the public procurement process from the CU through the portal’s public.
+
+***
+
+The system architecture is based on a generic UNCITRAL-aligned eProcurement systems architecture, that can be consulted here: [ARCHITECTURE OF THE OCDS OPEN SOURCE CENTRAL UNIT OF THE ELECTRONIC PUBLIC PROCUREMENT SYSTEM](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/ARCHITECTURE%20OF%20THE%20OCDS%20OPEN%20SOURCE%20CENTRAL%20UNIT%20OF%20THE%20ELECTRONIC%20PUBLIC%20PROCUREMENT%20SYSTEM.pdf)
