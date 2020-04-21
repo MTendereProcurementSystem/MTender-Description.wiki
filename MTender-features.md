@@ -27,3 +27,5 @@ The following table provides a high-level description of the MTender modules:
 |**eNotification**|This module enables communications among system users and notifications on new events in the public procurement process.|
 |**Cabinets for single users**|Cabinets are dedicated work areas for single users (PPA, Remedies Body and central purchasing bodies) located on the public portal within the system, where they can execute their specific functions and access the information they need within the system.|
 |**eComplaint**|This module enables the registration, examination and settlement of complaints using electronic processes within the MTender system.|
+
+Complete information about the functional, non-functional and technical requirements can be consulted at: [Functional, non functional and technical specifications](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/MTender_Technical%20Specification_v17.0.pdf)
