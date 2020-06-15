@@ -5,7 +5,7 @@
 # General
 ## [Introduction](https://mtendereprocurementsystem.github.io/MTender-Documentation/#h.backInfo)
 ## [Business](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/1.%20MTender_Technical%20Specification_v17.0.docx)
-## [Differential factors]
+## Differential factors
 #### [OCDS]()
 #### [BPMN]()
 ## [Time and costs]()
