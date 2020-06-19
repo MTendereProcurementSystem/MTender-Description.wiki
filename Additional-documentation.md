@@ -19,4 +19,4 @@
 ## [Test Cases Documents]()
 ## [Test Report]()
 ## [Test Data]()
-## [Audit](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/8.%20MTender%20Audit%20Report%20-%20Final.docx)
+## [Audit report](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/8.%20MTender%20Audit%20Report%20-%20Final.docx)
