@@ -12,7 +12,10 @@
     * [MConnect Information available](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/6.2.%20MConnect%20Integration%20_requested%20vs%20available%20data.docx)
 
 * [Audit report](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/8.%20MTender%20Audit%20Report%20-%20Final.docx)
+    * [Audit Terms of Reference](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/8.1.%20EBRD_ToR%20for%20MTender%20Phase%202%20Pilot%20Implementation%20Auditor.docx)
 
 * [Multi-criteria eAuction documentation](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/7.%20Report%20of%20completion%20of%20Multi-Criteria%20eAuction.docx)
 
-* [MTender webportal deployment guide](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/9.%20MTender%20Web%20Portal%20Deployment%20Guide.pdf)
+* [MTender webportal deployment guide](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/9.%20MTender%20Web%20Portal%20Deployment%20Guide.pdf
+
+* [MTender Handover presentation](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/10.%20MTender%20Handover%20presentation.pptx)
