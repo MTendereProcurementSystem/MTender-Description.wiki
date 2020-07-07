@@ -16,6 +16,6 @@
 
 * [Multi-criteria eAuction documentation](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/7.%20Report%20of%20completion%20of%20Multi-Criteria%20eAuction.docx)
 
-* [MTender webportal deployment guide](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/9.%20MTender%20Web%20Portal%20Deployment%20Guide.pdf
+* [MTender webportal deployment guide](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/9.%20MTender%20Web%20Portal%20Deployment%20Guide.pdf)
 
 * [MTender Handover presentation](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/10.%20MTender%20Handover%20presentation.pptx)
