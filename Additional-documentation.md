@@ -1,4 +1,3 @@
-# **Additional documentation**
 
 * [Business requirements and use cases](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/1.%20MTender_Technical%20Specification_v17.0.docx)
 
