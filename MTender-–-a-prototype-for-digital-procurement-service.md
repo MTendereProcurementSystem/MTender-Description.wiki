@@ -1,6 +1,6 @@
 **MTender** offers an end-to-end electronic procurement system with the three main characteristics of (i) modularity, which enables flexibility, self-executability and high levels of data resilience; (ii) networked interoperability of the digital procurement solution, which allows for its open multi-platform implementation; and (iii) a transparent and comprehensive digital solution with structured transactional data, which allows for further public procurement process analyses.
 
-[ ![](https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/End-to-end_digital_process.png) ](https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/End-to-end_digital_process.png)
+[ ![](https://github.com/MTender-Description/MTender/blob/master/Pictures%20and%20logos/End-to-end_digital_process.png) ](https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/End-to-end_digital_process.png)
 
 More specifically:
 
