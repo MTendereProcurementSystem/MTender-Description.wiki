@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="500" src="https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/MTender_logo.png">
+  <img width="500" src="https://github.com/MTender-Description/MTender/blob/master/Pictures%20and%20logos/MTender_logo.png">
 </p>
 
 # Welcome to the **MTender** wiki!
@@ -12,7 +12,7 @@
 
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MTendereProcurementSystem/MTender/blob/master/Pictures%20and%20logos/MTender%20web.png">
+  <img width="460" height="300" src="https://github.com/MTender-Description/MTender/blob/master/Pictures%20and%20logos/MTender%20web.png">
 </p>
 
 Read more about **MTender** on the website: [www.mtender.gov.md](www.mtender.gov.md)
