@@ -19,3 +19,5 @@
 * [MTender webportal deployment guide](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/9.%20MTender%20Web%20Portal%20Deployment%20Guide.pdf)
 
 * [MTender Handover presentation](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/10.%20MTender%20Handover%20presentation.pptx)
+
+* [EU Delegation - Terms of Reference of eProcurement system](https://github.com/MTendereProcurementSystem/MTender-Description/blob/master/supporting%20documents/11.%20EU%20Delegation%20Annex%20II%20ToR_TA%20e-procurement.pdf)
